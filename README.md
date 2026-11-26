@@ -40,7 +40,7 @@ Dado que el concurso se desarrolla únicamente en terminal, utiliza estos comand
 ```bash
 javac Main.java
 java Main
-
+```
 
 ## Problemas de Entrenamiento
 ** Entrenamiento A

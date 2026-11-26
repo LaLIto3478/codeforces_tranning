@@ -37,3 +37,19 @@ Dado que el concurso se desarrolla únicamente en terminal[cite: 1], utiliza est
 ```bash
 javac Main.java
 java Main
+
+
+## Problemas de Entrenamiento
+** Entrenamiento A
+1. https://codeforces.com/contest/732/problem/A
+2. https://codeforces.com/problemset/problem/767/A
+3. https://codeforces.com/contest/318/problem/A
+4. https://codeforces.com/contest/1/problem/A
+5. https://codeforces.com/contest/514/problem/A
+
+** Entrenamiento B
+1. https://codeforces.com/contest/558/problem/A
+2. https://codeforces.com/contest/218/problem/A
+3. https://codeforces.com/contest/363/problem/B
+4. https://codeforces.com/contest/66/problem/B
+5. https://codeforces.com/problemset/problem/706/B
